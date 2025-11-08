@@ -1,0 +1,835 @@
+#EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
+#EXTINF:-1, PH | CINEMO!
+https://d1bail49udbz1k.cloudfront.net/out/v1/78e282e04f0944f3ad0aa1db7a1be645/index_3.m3u8
+#EXTINF:-1, PH | PBO CHANNEL
+http://user.scalecdn.co:8080/live/22707073/00642582/567735.m3u8?thanos1975
+#EXTINF:-1, PH | ONE PH
+http://user.scalecdn.co:8080/live/22707073/00642582/567732.m3u8?thanos1975
+#EXTINF:-1, PH | ONE SPORTS
+http://user.scalecdn.co:8080/live/22707073/00642582/546796.m3u8?thanos1975
+#EXTINF:-1, PH | ONE SPORTS PLUS
+http://user.scalecdn.co:8080/live/22707073/00642582/651753.m3u8?thanos1975
+#EXTINF:-1, PH | PBA RUSH
+http://user.scalecdn.co:8080/live/22707073/00642582/651751.m3u8?thanos1975
+#EXTINF:-1, PH | UAAP VARSITY CHANNEL
+http://user.scalecdn.co:8080/live/22707073/00642582/651752.m3u8?thanos1975
+#EXTINF:-1, PH | TV5
+http://user.scalecdn.co:8080/live/22707073/00642582/546800.m3u8?thanos1975
+#EXTINF:-1, PH | GMA PINOY TV
+http://user.scalecdn.co:8080/live/22707073/00642582/546784.m3u8?thanos1975
+#EXTINF:-1, PH | TFC
+http://user.scalecdn.co:8080/live/22707073/00642582/546785.m3u8?thanos1975
+#EXTINF:-1, PH | TRAVEL CHANNEL
+http://user.scalecdn.co:8080/live/22707073/00642582/567747.m3u8?thanos1975
+#EXTINF:-1, PH | SARI-SARI
+http://user.scalecdn.co:8080/live/22707073/00642582/567740.m3u8?thanos1975
+#EXTINF:-1, PH | JUNGO PINOY TV
+https://jungotvstream.chanall.tv/jungotv/jungopinoytv/playlist_1080p.m3u8
+#EXTINF:-1, PH | HALLYPOP
+https://jungotvstream.chanall.tv/jungotv/hallypop/playlist_1080p.m3u8
+#EXTINF:-1, PH | GMA 7
+http://cf.10159875.cloud:80/play/live.php?mac=00:1A:79:12:5A:DC&stream=1548700&extension=ts&play_token=L9FV2p3QSV
+#EXTINF:-1, PH | SINE MANILA
+http://cf.10159875.cloud:80/play/live.php?mac=00:1A:79:12:5A:DC&stream=440660&extension=ts&play_token=ebD0A4JSHI
+#EXTINF:-1 tvg-name="CA Sportsnet East (D)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA Sportsnet East (D)[1920x1080].png",CA Sportsnet East (D)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/41836
+#EXTINF:-1 tvg-name="CA CP24 News HD (D)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA CP24 News HD (D)[1920x1080].png",CA CP24 News HD (D)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57357
+#EXTINF:-1 tvg-name="CA: CP24 HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: CP24 HD[1920x1080].png",CA: CP24 HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57257
+#EXTINF:-1 tvg-name="CA: CPAC[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: CPAC[1920x1080].png",CA: CPAC[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57402
+#EXTINF:-1 tvg-name="CA: E! CANADA HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: E! CANADA HD[1920x1080].png",CA: E! CANADA HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57249
+#EXTINF:-1 tvg-name="CA Food Network[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA Food Network[1920x1080].png",CA Food Network[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57247
+#EXTINF:-1 tvg-name="CA MSNBC (R)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA MSNBC (R)[1920x1080].png",CA MSNBC (R)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47332
+#EXTINF:-1 tvg-name="CA MTV2 (E)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA MTV2 (E)[1920x1080].png",CA MTV2 (E)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57447
+#EXTINF:-1 tvg-name="CA: NFL NETWORK HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: NFL NETWORK HD[1920x1080].png",CA: NFL NETWORK HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47346
+#EXTINF:-1 tvg-name="CA Sportsnet World HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA Sportsnet World HD[1920x1080].png",CA Sportsnet World HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/75675
+#EXTINF:-1 tvg-name="CA TSN 2 HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 2 HD[1920x1080].png",CA TSN 2 HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47442
+#EXTINF:-1 tvg-name="CA TSN 3 HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 3 HD[1920x1080].png",CA TSN 3 HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47444
+#EXTINF:-1 tvg-name="CA: World Fishing Network[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: World Fishing Network[1920x1080].png",CA: World Fishing Network[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57471
+#EXTINF:-1 tvg-name="UK MOVIES: SKY CINEMA DRAMA[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK MOVIES: SKY CINEMA DRAMA[1920x1080].png",UK MOVIES: SKY CINEMA DRAMA[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35251
+#EXTINF:-1 tvg-name="UK: RTE NEWS[2098x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK: RTE NEWS[2098x1080].png",UK: RTE NEWS[2098x1080]
+http://nocable.cc:8080/5AGbfz/324331/79108
+#EXTINF:-1 tvg-name="UK-5[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-5[1920x1080].png",UK-5[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53675
+#EXTINF:-1 tvg-name="UK-Channel 5[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Channel 5[1920x1080].png",UK-Channel 5[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53653
+#EXTINF:-1 tvg-name="UK-Film 4[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Film 4[1920x1080].png",UK-Film 4[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53702
+#EXTINF:-1 tvg-name="UK-H2[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-H2[1920x1080].png",UK-H2[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53692
+#EXTINF:-1 tvg-name="UK-Investigation Discovery[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Investigation Discovery[1920x1080].png",UK-Investigation Discovery[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53687
+#EXTINF:-1 tvg-name="UK-ITV[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-ITV[1920x1080].png",UK-ITV[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53651
+#EXTINF:-1 tvg-name="UK-Sky Cinema Animation[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Sky Cinema Animation[1920x1080].png",UK-Sky Cinema Animation[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53698
+#EXTINF:-1 tvg-name="UK-Sky Cinema Premier[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Sky Cinema Premier[1920x1080].png",UK-Sky Cinema Premier[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35256
+#EXTINF:-1 tvg-name="UK Sky Sports F1 FHD (D)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK Sky Sports F1 FHD (D)[1920x1080].png",UK Sky Sports F1 FHD (D)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53704
+#EXTINF:-1 tvg-name="UK-Sky Sports Main Event[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Sky Sports Main Event[1920x1080].png",UK-Sky Sports Main Event[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35243
+#EXTINF:-1 tvg-name="UK-Sky Sports News[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Sky Sports News[1920x1080].png",UK-Sky Sports News[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35241
+#EXTINF:-1 tvg-name="UK-TLC[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-TLC[1920x1080].png",UK-TLC[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53681
+#EXTINF:-1 tvg-name="UK Sky Sports F1 FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK Sky Sports F1 FHD[1920x1080].png",UK Sky Sports F1 FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35244
+#EXTINF:-1 tvg-name="US CHARGE![1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CHARGE![1920x1080].png",US CHARGE![1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/79594
+#EXTINF:-1 tvg-name="US Lifetime Movies[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Lifetime Movies[1920x1080].png",US Lifetime Movies[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/20863
+#EXTINF:-1 tvg-name="US NBC Sports Network (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC Sports Network (F)[1920x1080].png",US NBC Sports Network (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46725
+#EXTINF:-1 tvg-name="US: WWE NETWORK[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US: WWE NETWORK[1920x1080].png",US: WWE NETWORK[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/11645
+#EXTINF:-1 tvg-name="US NBC (KXAN) Austin[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (KXAN) Austin[1920x1080].png",US NBC (KXAN) Austin[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/17749
+#EXTINF:-1 tvg-name="US NBC Sports Network (FHD)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC Sports Network (FHD)[1920x1080].png",US NBC Sports Network (FHD)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/20926
+#EXTINF:-1 tvg-name="US NBC Sports Philly (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC Sports Philly (F)[1920x1080].png",US NBC Sports Philly (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/20943
+#EXTINF:-1 tvg-name="US Nickelodeon East (A)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Nickelodeon East (A)[1920x1080].png",US Nickelodeon East (A)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/38
+#EXTINF:-1 tvg-name="US Spectrum SportsNet LA Dodgers (HD)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Spectrum SportsNet LA Dodgers (HD)[1920x1080].png",US Spectrum SportsNet LA Dodgers (HD)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/31636
+#EXTINF:-1 tvg-name="USA: Showtime NEXT[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: Showtime NEXT[1920x1080].png",USA: Showtime NEXT[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/9316
+#EXTINF:-1 tvg-name="US 5 StarMax[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US 5 StarMax[1920x1080].png",US 5 StarMax[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/13381
+#EXTINF:-1 tvg-name="US AMC[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US AMC[1920x1080].png",US AMC[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/18925
+#EXTINF:-1 tvg-name="US CBS News[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CBS News[1920x1080].png",US CBS News[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/21259
+#EXTINF:-1 tvg-name="US Cinemax (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Cinemax (East)[1920x1080].png",US Cinemax (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/13380
+#EXTINF:-1 tvg-name="USA: CMT[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: CMT[1920x1080].png",USA: CMT[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46706
+#EXTINF:-1 tvg-name="US Comet (S)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Comet (S)[1920x1080].png",US Comet (S)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/66244
+#EXTINF:-1 tvg-name="USA: DOGTV[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: DOGTV[1920x1080].png",USA: DOGTV[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53539
+#EXTINF:-1 tvg-name="US Epix Drive IN (S)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Epix Drive IN (S)[1920x1080].png",US Epix Drive IN (S)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/14193
+#EXTINF:-1 tvg-name="USA: Epix Hits[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: Epix Hits[1920x1080].png",USA: Epix Hits[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/12744
+#EXTINF:-1 tvg-name="US EPIX2 (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US EPIX2 (East)[1920x1080].png",US EPIX2 (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/12730
+#EXTINF:-1 tvg-name="USA: Food Network HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: Food Network HD[1920x1080].png",USA: Food Network HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/7323
+#EXTINF:-1 tvg-name="US Hallmark Channel[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Hallmark Channel[1920x1080].png",US Hallmark Channel[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46719
+#EXTINF:-1 tvg-name="US HBO East HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US HBO East HD[1920x1080].png",US HBO East HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46713
+#EXTINF:-1 tvg-name="US HGTV (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US HGTV (East)[1920x1080].png",US HGTV (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46717
+#EXTINF:-1 tvg-name="US insp[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US insp[1920x1080].png",US insp[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/16262
+#EXTINF:-1 tvg-name="US Laff (KNVA)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Laff (KNVA)[1920x1080].png",US Laff (KNVA)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/17777
+#EXTINF:-1 tvg-name="US More Max[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US More Max[1920x1080].png",US More Max[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/17776
+#EXTINF:-1 tvg-name="US MSNBC[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US MSNBC[1920x1080].png",US MSNBC[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/21376
+#EXTINF:-1 tvg-name="US One America News[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US One America News[1920x1080].png",US One America News[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/21752
+#EXTINF:-1 tvg-name="USA: OUTSIDE TV[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: OUTSIDE TV[1920x1080].png",USA: OUTSIDE TV[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/20865
+#EXTINF:-1 tvg-name="US Paramount Network[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Paramount Network[1920x1080].png",US Paramount Network[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46694
+#EXTINF:-1 tvg-name="US GAC Living (S)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US GAC Living (S)[1920x1080].png",US GAC Living (S)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/75654
+#EXTINF:-1 tvg-name="USA: AMC Thrillers[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: AMC Thrillers[1920x1080].png",USA: AMC Thrillers[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/66243
+#EXTINF:-1 tvg-name="US Showtime East[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Showtime East[1920x1080].png",US Showtime East[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46214
+#EXTINF:-1 tvg-name="US Showtime Women (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Showtime Women (East)[1920x1080].png",US Showtime Women (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/17778
+#EXTINF:-1 tvg-name="US TLC (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TLC (East)[1920x1080].png",US TLC (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46691
+#EXTINF:-1 tvg-name="US TLC East[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TLC East[1920x1080].png",US TLC East[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/12734
+#EXTINF:-1 tvg-name="US TLC (east)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TLC (east)[1920x1080].png",US TLC (east)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47703
+#EXTINF:-1 tvg-name="US TV Land[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TV Land[1920x1080].png",US TV Land[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46696
+#EXTINF:-1 tvg-name="US VH1 (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US VH1 (East)[1920x1080].png",US VH1 (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46705
+#EXTINF:-1 tvg-name="US VH1[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US VH1[1920x1080].png",US VH1[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/7404
+#EXTINF:-1 tvg-name="US VICELAND[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US VICELAND[1920x1080].png",US VICELAND[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46697
+#EXTINF:-1 tvg-name="US World Fishing Network (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US World Fishing Network (F)[1920x1080].png",US World Fishing Network (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/10477
+#EXTINF:-1 tvg-name="CA (Carib) FEVA (E)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA (Carib) FEVA (E)[1920x1080].png",CA (Carib) FEVA (E)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/100457
+#EXTINF:-1 tvg-name="PH GMA Pinoy TV (X)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/PH GMA Pinoy TV (X)[1920x1080].png",PH GMA Pinoy TV (X)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/101826
+#EXTINF:-1 tvg-name="UK: CBS JUSTICE[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK: CBS JUSTICE[1920x1080].png",UK: CBS JUSTICE[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/134942
+#EXTINF:-1 tvg-name="UK: SKY SPORTS MAIN EVENT HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK: SKY SPORTS MAIN EVENT HD[1920x1080].png",UK: SKY SPORTS MAIN EVENT HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/137720
+#EXTINF:-1 tvg-name="US Asian (Hindi) SET Max (S)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Asian (Hindi) SET Max (S)[1920x1080].png",US Asian (Hindi) SET Max (S)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/125814
+#EXTINF:-1 tvg-name="US Comet[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Comet[1920x1080].png",US Comet[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/125831
+#EXTINF:-1 tvg-name="US CW (WUPA) Atlanta[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CW (WUPA) Atlanta[1920x1080].png",US CW (WUPA) Atlanta[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/139462
+#EXTINF:-1 tvg-name="US NBC (WDAM) Laurel (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WDAM) Laurel (F)[1920x1080].png",US NBC (WDAM) Laurel (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/140399
+#EXTINF:-1 tvg-name="US NBC 12 (WBOY) Clarksburg (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC 12 (WBOY) Clarksburg (F)[1920x1080].png",US NBC 12 (WBOY) Clarksburg (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/160729
+#EXTINF:-1 tvg-name="US PBS (WNET) NY | New York (D)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US PBS (WNET) NY | New York (D)[1920x1080].png",US PBS (WNET) NY | New York (D)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/149622
+#EXTINF:-1 tvg-name="US Real America's Voice (STV)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Real America's Voice (STV)[1920x1080].png",US Real America's Voice (STV)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/160581
+#EXTINF:-1 tvg-name="US World Poker Tour[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US World Poker Tour[1920x1080].png",US World Poker Tour[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/140815
+#EXTINF:-1 tvg-name="US: CSPAN FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US: CSPAN FHD[1920x1080].png",US: CSPAN FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/136589
+#EXTINF:-1 tvg-name="US: NEWS 12 CONNECTICUT HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US: NEWS 12 CONNECTICUT HD[1920x1080].png",US: NEWS 12 CONNECTICUT HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/159246
+#EXTINF:-1 tvg-name="US: NEWS 12 NEW JERSEY FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US: NEWS 12 NEW JERSEY FHD[1920x1080].png",US: NEWS 12 NEW JERSEY FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/167741
+#EXTINF:-1 tvg-name="USA: NFL REDZONE[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/USA: NFL REDZONE[1920x1080].png",USA: NFL REDZONE[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/159118
+#EXTINF:-1 tvg-name="US abc9 (WTVA) Tupelo[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US abc9 (WTVA) Tupelo[1920x1080].png",US abc9 (WTVA) Tupelo[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/173099
+#EXTINF:-1 tvg-name="US NBC (WALB) Albany (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WALB) Albany (F)[1920x1080].png",US NBC (WALB) Albany (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/173119
+#EXTINF:-1 tvg-name="CA TSN 1 (R)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 1 (R)[1920x1080].png",CA TSN 1 (R)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47440
+#EXTINF:-1 tvg-name="CA TSN 2 (R)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 2 (R)[1920x1080].png",CA TSN 2 (R)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/16129
+#EXTINF:-1 tvg-name="US GetTV[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US GetTV[1920x1080].png",US GetTV[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/18366
+#EXTINF:-1 tvg-name="CA: CP24 FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA: CP24 FHD[1920x1080].png",CA: CP24 FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47218
+#EXTINF:-1 tvg-name="CA Treehouse (R)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA Treehouse (R)[1920x1080].png",CA Treehouse (R)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/57371
+#EXTINF:-1 tvg-name="CA TSN 4 (B)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 4 (B)[1920x1080].png",CA TSN 4 (B)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/47446
+#EXTINF:-1 tvg-name="US Nick JR East (A)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Nick JR East (A)[1920x1080].png",US Nick JR East (A)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/9807
+#EXTINF:-1 tvg-name="US Oxygen (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Oxygen (East)[1920x1080].png",US Oxygen (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/9245
+#EXTINF:-1 tvg-name="US Showtime Family Zone (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US Showtime Family Zone (East)[1920x1080].png",US Showtime Family Zone (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/13481
+#EXTINF:-1 tvg-name="US NFL Network[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NFL Network[1920x1080].png",US NFL Network[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/83724
+#EXTINF:-1 tvg-name="UK: SKY SPORTS ARENA FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK: SKY SPORTS ARENA FHD[1920x1080].png",UK: SKY SPORTS ARENA FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/137719
+#EXTINF:-1 tvg-name="US TeenNick[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TeenNick[1920x1080].png",US TeenNick[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/140004
+#EXTINF:-1 tvg-name="UK: SKY SP RACING FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK: SKY SP RACING FHD[1920x1080].png",UK: SKY SP RACING FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/76842
+#EXTINF:-1 tvg-name="UK-Discovery Channel[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-Discovery Channel[1920x1080].png",UK-Discovery Channel[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53684
+#EXTINF:-1 tvg-name="UK-ITV 4[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-ITV 4[1920x1080].png",UK-ITV 4[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53666
+#EXTINF:-1 tvg-name="UK ITV2 HD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK ITV2 HD[1920x1080].png",UK ITV2 HD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53671
+#EXTINF:-1 tvg-name="UK-MUTV[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK-MUTV[1920x1080].png",UK-MUTV[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53717
+#EXTINF:-1 tvg-name="UK Sky Sports Golf FHD[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK Sky Sports Golf FHD[1920x1080].png",UK Sky Sports Golf FHD[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/35240
+#EXTINF:-1 tvg-name="UK Sky Sports Mix FHD (D)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/UK Sky Sports Mix FHD (D)[1920x1080].png",UK Sky Sports Mix FHD (D)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/53706
+#EXTINF:-1 tvg-name="US HBO Family (East)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US HBO Family (East)[1920x1080].png",US HBO Family (East)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/17772
+#EXTINF:-1 tvg-name="US TNT (West)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US TNT (West)[1920x1080].png",US TNT (West)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/46688
+#EXTINF:-1 tvg-name="US NBC (WFLA)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WFLA)[1920x1080].png",US NBC (WFLA)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/120950
+#EXTINF:-1 tvg-name="US NBC South Florida News (PC)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC South Florida News (PC)[1920x1080].png",US NBC South Florida News (PC)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/121142
+#EXTINF:-1 tvg-name="US CBS (KYW) Philadelphia (F)[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (KYW) Philadelphia (F)[1920x1080].png",US CBS (KYW) Philadelphia (F)[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/121150
+#EXTINF:-1 tvg-name="US CBS 32 (WLKY) Louisville[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 32 (WLKY) Louisville[1920x1080].png",US CBS 32 (WLKY) Louisville[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/121160
+#EXTINF:-1 tvg-name="US abc10 (WPLG) Miami[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US abc10 (WPLG) Miami[1920x1080].png",US abc10 (WPLG) Miami[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/121245
+#EXTINF:-1 tvg-name="US CBS 5 (WCSC) Charleston[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 5 (WCSC) Charleston[1920x1080].png",US CBS 5 (WCSC) Charleston[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/122058
+#EXTINF:-1 tvg-name="US NBC (WAGT) Augusta[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WAGT) Augusta[1920x1080].png",US NBC (WAGT) Augusta[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/122271
+#EXTINF:-1 tvg-name="CBS: ME PORTLAND WGME[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/CBS: ME PORTLAND WGME[1920x1080].png",CBS: ME PORTLAND WGME[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/122277
+#EXTINF:-1 tvg-name="US The Cowboy Channel[1920x1080]" tvg-logo="https://live.fanmingming.cn/tv/US The Cowboy Channel[1920x1080].png",US The Cowboy Channel[1920x1080]
+http://nocable.cc:8080/5AGbfz/324331/122527
+#EXTINF:-1 tvg-name="CA Global Maritimes HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Maritimes HD[960x540].png",CA Global Maritimes HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/171954
+#EXTINF:-1 tvg-name="CA HPItv East HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA HPItv East HD[960x540].png",CA HPItv East HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/173131
+#EXTINF:-1 tvg-name="US MY 9 (WWOR) New York[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US MY 9 (WWOR) New York[960x540].png",US MY 9 (WWOR) New York[960x540]
+http://nocable.cc:8080/5AGbfz/324331/176368
+#EXTINF:-1 tvg-name="US Black News Channel (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Black News Channel (A)[960x540].png",US Black News Channel (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/176811
+#EXTINF:-1 tvg-name="US abc 7 (WJLA) Washington[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc 7 (WJLA) Washington[1280x720].png",US abc 7 (WJLA) Washington[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/167753
+#EXTINF:-1 tvg-name="US FOX 17 (KDSM) Des Moines[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX 17 (KDSM) Des Moines[1280x720].png",US FOX 17 (KDSM) Des Moines[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/171157
+#EXTINF:-1 tvg-name="US Family Entertainment Television[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US Family Entertainment Television[1280x720].png",US Family Entertainment Television[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/172481
+#EXTINF:-1 tvg-name="US ABC 7 (KATV) Little Rock (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 7 (KATV) Little Rock (H)[1280x720].png",US ABC 7 (KATV) Little Rock (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/172655
+#EXTINF:-1 tvg-name="US CBS 4 (WCBI) Tupelo (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 4 (WCBI) Tupelo (F)[1280x720].png",US CBS 4 (WCBI) Tupelo (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/173100
+#EXTINF:-1 tvg-name="US ABC 13 (WTVG) Toledo[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 13 (WTVG) Toledo[1280x720].png",US ABC 13 (WTVG) Toledo[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/173830
+#EXTINF:-1 tvg-name="US Fox 2 (KTVU) San Francisco[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US Fox 2 (KTVU) San Francisco[1280x720].png",US Fox 2 (KTVU) San Francisco[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/176768
+#EXTINF:-1 tvg-name="CA : APTN[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA : APTN[960x540].png",CA : APTN[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57320
+#EXTINF:-1 tvg-name="CA (FR) CinePOP SD (P)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) CinePOP SD (P)[960x540].png",CA (FR) CinePOP SD (P)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57480
+#EXTINF:-1 tvg-name="CA (FR) Evasion SD (P)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) Evasion SD (P)[960x540].png",CA (FR) Evasion SD (P)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57482
+#EXTINF:-1 tvg-name="CA (FR) Historia HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) Historia HD[960x540].png",CA (FR) Historia HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57483
+#EXTINF:-1 tvg-name="CA-FR | ICI VANCOUVER FR[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA-FR | ICI VANCOUVER FR[960x540].png",CA-FR | ICI VANCOUVER FR[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57485
+#EXTINF:-1 tvg-name="CA (FR) Disney La Chaine (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) Disney La Chaine (R)[960x540].png",CA (FR) Disney La Chaine (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57481
+#EXTINF:-1 tvg-name="CA-FR | METEO[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA-FR | METEO[960x540].png",CA-FR | METEO[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57486
+#EXTINF:-1 tvg-name="CA (FR) Super Ecran 3 SD (P)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) Super Ecran 3 SD (P)[960x540].png",CA (FR) Super Ecran 3 SD (P)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/66365
+#EXTINF:-1 tvg-name="CA (FR) TFO HD (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) TFO HD (R)[960x540].png",CA (FR) TFO HD (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57495
+#EXTINF:-1 tvg-name="CA (FR) TVA Montreal FHD (B)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) TVA Montreal FHD (B)[960x540].png",CA (FR) TVA Montreal FHD (B)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57497
+#EXTINF:-1 tvg-name="CA (FR) NOOVO (D)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) NOOVO (D)[960x540].png",CA (FR) NOOVO (D)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57501
+#EXTINF:-1 tvg-name="CA Sportsnet One (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Sportsnet One (E)[960x540].png",CA Sportsnet One (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/10247
+#EXTINF:-1 tvg-name="CA: A&E[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: A&E[960x540].png",CA: A&E[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57476
+#EXTINF:-1 tvg-name="CA A&E[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA A&E[960x540].png",CA A&E[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57264
+#EXTINF:-1 tvg-name="CA: ABC SPARK[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: ABC SPARK[960x540].png",CA: ABC SPARK[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57375
+#EXTINF:-1 tvg-name="CA: AMC[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: AMC[960x540].png",CA: AMC[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57376
+#EXTINF:-1 tvg-name="CA: BNN Bloomberg HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: BNN Bloomberg HD[960x540].png",CA: BNN Bloomberg HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57358
+#EXTINF:-1 tvg-name="CA CBC NEWS NETWORK (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CBC NEWS NETWORK (E)[960x540].png",CA CBC NEWS NETWORK (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57304
+#EXTINF:-1 tvg-name="CA CBC Calgary HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CBC Calgary HD[960x540].png",CA CBC Calgary HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57381
+#EXTINF:-1 tvg-name="CA CBC Toronto[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CBC Toronto[960x540].png",CA CBC Toronto[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57260
+#EXTINF:-1 tvg-name="CA: CBC Vancouver[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: CBC Vancouver[960x540].png",CA: CBC Vancouver[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57391
+#EXTINF:-1 tvg-name="CA CHCH (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CHCH (E)[960x540].png",CA CHCH (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57393
+#EXTINF:-1 tvg-name="CA CITY TV CALGARY (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CITY TV CALGARY (E)[960x540].png",CA CITY TV CALGARY (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/75652
+#EXTINF:-1 tvg-name="CA City TV Toronto (D)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA City TV Toronto (D)[960x540].png",CA City TV Toronto (D)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57394
+#EXTINF:-1 tvg-name="CA: CITY TV TORONTO HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: CITY TV TORONTO HD[960x540].png",CA: CITY TV TORONTO HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57307
+#EXTINF:-1 tvg-name="CA CITY TV VANCOUVER (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CITY TV VANCOUVER (E)[960x540].png",CA CITY TV VANCOUVER (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57395
+#EXTINF:-1 tvg-name="CA CMT[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CMT[960x540].png",CA CMT[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57258
+#EXTINF:-1 tvg-name="CA Cottage Life HD (B)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Cottage Life HD (B)[960x540].png",CA Cottage Life HD (B)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47217
+#EXTINF:-1 tvg-name="CA CP24 News HD (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CP24 News HD (E)[960x540].png",CA CP24 News HD (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57401
+#EXTINF:-1 tvg-name="CA CP24 HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CP24 HD[960x540].png",CA CP24 HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57345
+#EXTINF:-1 tvg-name="CA: CPAC English[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: CPAC English[960x540].png",CA: CPAC English[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57352
+#EXTINF:-1 tvg-name="CA CPAC HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CPAC HD[960x540].png",CA CPAC HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57351
+#EXTINF:-1 tvg-name="CA: CRIME & INVESTIGATION[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: CRIME & INVESTIGATION[960x540].png",CA: CRIME & INVESTIGATION[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57256
+#EXTINF:-1 tvg-name="CA CTV CALGARY (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV CALGARY (E)[960x540].png",CA CTV CALGARY (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57964
+#EXTINF:-1 tvg-name="CA CTV 2 London HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV 2 London HD[960x540].png",CA CTV 2 London HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/58546
+#EXTINF:-1 tvg-name="CA CTV Sci-Fi Channel (B)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV Sci-Fi Channel (B)[960x540].png",CA CTV Sci-Fi Channel (B)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57253
+#EXTINF:-1 tvg-name="CA CTV Toronto HD (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV Toronto HD (R)[960x540].png",CA CTV Toronto HD (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47296
+#EXTINF:-1 tvg-name="CA: Discovery Science[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Discovery Science[960x540].png",CA: Discovery Science[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57418
+#EXTINF:-1 tvg-name="CA Disney XD (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Disney XD (R)[960x540].png",CA Disney XD (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57420
+#EXTINF:-1 tvg-name="CA: DTOUR HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: DTOUR HD[960x540].png",CA: DTOUR HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57250
+#EXTINF:-1 tvg-name="CA E! (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA E! (R)[960x540].png",CA E! (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57422
+#EXTINF:-1 tvg-name="US Discovery Family[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Discovery Family[960x540].png",US Discovery Family[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57347
+#EXTINF:-1 tvg-name="CA: Family Jr HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Family Jr HD[960x540].png",CA: Family Jr HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57346
+#EXTINF:-1 tvg-name="CA: FX HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: FX HD[960x540].png",CA: FX HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57268
+#EXTINF:-1 tvg-name="CA: GLOBAL TORONTO[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: GLOBAL TORONTO[960x540].png",CA: GLOBAL TORONTO[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57302
+#EXTINF:-1 tvg-name="CA: Global Vancouver[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Global Vancouver[960x540].png",CA: Global Vancouver[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57436
+#EXTINF:-1 tvg-name="CA: Golf Channel HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Golf Channel HD[960x540].png",CA: Golf Channel HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57362
+#EXTINF:-1 tvg-name="CA HISTORY[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA HISTORY[960x540].png",CA HISTORY[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47302
+#EXTINF:-1 tvg-name="CA HISTORY (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA HISTORY (E)[960x540].png",CA HISTORY (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57272
+#EXTINF:-1 tvg-name="CA: HLN[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: HLN[960x540].png",CA: HLN[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57441
+#EXTINF:-1 tvg-name="CA Lifetime[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Lifetime[960x540].png",CA Lifetime[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57271
+#EXTINF:-1 tvg-name="CA: Lifetime Movie Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Lifetime Movie Network[960x540].png",CA: Lifetime Movie Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57444
+#EXTINF:-1 tvg-name="CA Love Nature HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Love Nature HD[960x540].png",CA Love Nature HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47324
+#EXTINF:-1 tvg-name="CA: MAKEFUL[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: MAKEFUL[960x540].png",CA: MAKEFUL[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57270
+#EXTINF:-1 tvg-name="CA: MOVIETIME HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: MOVIETIME HD[960x540].png",CA: MOVIETIME HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47331
+#EXTINF:-1 tvg-name="CA: MTV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: MTV[960x540].png",CA: MTV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57446
+#EXTINF:-1 tvg-name="CA: MTV HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: MTV HD[960x540].png",CA: MTV HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57368
+#EXTINF:-1 tvg-name="CA Nickelodeon (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Nickelodeon (R)[960x540].png",CA Nickelodeon (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/47349
+#EXTINF:-1 tvg-name="CA Sportsnet West (FHD)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Sportsnet West (FHD)[960x540].png",CA Sportsnet West (FHD)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20975
+#EXTINF:-1 tvg-name="CA: SPORTSNET WEST[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: SPORTSNET WEST[960x540].png",CA: SPORTSNET WEST[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57300
+#EXTINF:-1 tvg-name="CA: TFO (FR)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: TFO (FR)[960x540].png",CA: TFO (FR)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57291
+#EXTINF:-1 tvg-name="CA TLC[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA TLC[960x540].png",CA TLC[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57290
+#EXTINF:-1 tvg-name="CA TSN 1 (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 1 (E)[960x540].png",CA TSN 1 (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57292
+#EXTINF:-1 tvg-name="CA TSN 3 HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 3 HD[960x540].png",CA TSN 3 HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/10389
+#EXTINF:-1 tvg-name="CA TSN 5[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA TSN 5[960x540].png",CA TSN 5[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57467
+#EXTINF:-1 tvg-name="CA: TV Ontario HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: TV Ontario HD[960x540].png",CA: TV Ontario HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57369
+#EXTINF:-1 tvg-name="CA: Vision[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Vision[960x540].png",CA: Vision[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57468
+#EXTINF:-1 tvg-name="CA W Network East (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA W Network East (E)[960x540].png",CA W Network East (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57284
+#EXTINF:-1 tvg-name="CA YES TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA YES TV[960x540].png",CA YES TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/57472
+#EXTINF:-1 tvg-name="US Bally Sports Florida (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Florida (A)[960x540].png",US Bally Sports Florida (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46794
+#EXTINF:-1 tvg-name="MLB Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/MLB Network[960x540].png",MLB Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/21360
+#EXTINF:-1 tvg-name="MLB Strike Zone[960x540]" tvg-logo="https://live.fanmingming.cn/tv/MLB Strike Zone[960x540].png",MLB Strike Zone[960x540]
+http://nocable.cc:8080/5AGbfz/324331/65699
+#EXTINF:-1 tvg-name="UK-BBC One[960x540]" tvg-logo="https://live.fanmingming.cn/tv/UK-BBC One[960x540].png",UK-BBC One[960x540]
+http://nocable.cc:8080/5AGbfz/324331/53649
+#EXTINF:-1 tvg-name="US Bally Sports Southeast[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Southeast[960x540].png",US Bally Sports Southeast[960x540]
+http://nocable.cc:8080/5AGbfz/324331/81111
+#EXTINF:-1 tvg-name="US NickToons[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NickToons[960x540].png",US NickToons[960x540]
+http://nocable.cc:8080/5AGbfz/324331/36
+#EXTINF:-1 tvg-name="US STARZ ENCORE Black[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US STARZ ENCORE Black[960x540].png",US STARZ ENCORE Black[960x540]
+http://nocable.cc:8080/5AGbfz/324331/16141
+#EXTINF:-1 tvg-name="US Bally Sports Detroit (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Detroit (A)[960x540].png",US Bally Sports Detroit (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20930
+#EXTINF:-1 tvg-name="US Bally Sports Midwest (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Midwest (A)[960x540].png",US Bally Sports Midwest (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/66795
+#EXTINF:-1 tvg-name="US Bally Sports Oklahoma (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Oklahoma (A)[960x540].png",US Bally Sports Oklahoma (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20934
+#EXTINF:-1 tvg-name="US Bally Sports Southeast[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Southeast[960x540].png",US Bally Sports Southeast[960x540]
+http://nocable.cc:8080/5AGbfz/324331/2213
+#EXTINF:-1 tvg-name="US Bally Sports North (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports North (A)[960x540].png",US Bally Sports North (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/58827
+#EXTINF:-1 tvg-name="US Bally Sports Detroit[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Detroit[960x540].png",US Bally Sports Detroit[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20936
+#EXTINF:-1 tvg-name="US FanDuel Sports Ohio[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US FanDuel Sports Ohio[960x540].png",US FanDuel Sports Ohio[960x540]
+http://nocable.cc:8080/5AGbfz/324331/17752
+#EXTINF:-1 tvg-name="US MASN (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US MASN (A)[960x540].png",US MASN (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/65697
+#EXTINF:-1 tvg-name="US MASN2[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US MASN2[960x540].png",US MASN2[960x540]
+http://nocable.cc:8080/5AGbfz/324331/65698
+#EXTINF:-1 tvg-name="US NBC Sports Boston (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC Sports Boston (A)[960x540].png",US NBC Sports Boston (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20939
+#EXTINF:-1 tvg-name="US Spectrum SportsNet Lakers (FHD)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Spectrum SportsNet Lakers (FHD)[960x540].png",US Spectrum SportsNet Lakers (FHD)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/21842
+#EXTINF:-1 tvg-name="US Tennis Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Tennis Channel[960x540].png",US Tennis Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20184
+#EXTINF:-1 tvg-name="USA: A&E[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: A&E[960x540].png",USA: A&E[960x540]
+http://nocable.cc:8080/5AGbfz/324331/59056
+#EXTINF:-1 tvg-name="US A&E (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US A&E (A)[960x540].png",US A&E (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/2201
+#EXTINF:-1 tvg-name="US ACC Network (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US ACC Network (A)[960x540].png",US ACC Network (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9273
+#EXTINF:-1 tvg-name="US ActionMAX (East)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US ActionMAX (East)[960x540].png",US ActionMAX (East)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/21013
+#EXTINF:-1 tvg-name="CA Adult Swim (R)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Adult Swim (R)[960x540].png",CA Adult Swim (R)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/11644
+#EXTINF:-1 tvg-name="US Altitude Sports HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Altitude Sports HD[960x540].png",US Altitude Sports HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/79545
+#EXTINF:-1 tvg-name="US Animal Planet[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Animal Planet[960x540].png",US Animal Planet[960x540]
+http://nocable.cc:8080/5AGbfz/324331/17870
+#EXTINF:-1 tvg-name="US AXS TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US AXS TV[960x540].png",US AXS TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/48324
+#EXTINF:-1 tvg-name="USA: Baby First HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: Baby First HD[960x540].png",USA: Baby First HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/58765
+#EXTINF:-1 tvg-name="US BBC America[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US BBC America[960x540].png",US BBC America[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20194
+#EXTINF:-1 tvg-name="US Bloomberg[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bloomberg[960x540].png",US Bloomberg[960x540]
+http://nocable.cc:8080/5AGbfz/324331/15158
+#EXTINF:-1 tvg-name="US Boomerang[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Boomerang[960x540].png",US Boomerang[960x540]
+http://nocable.cc:8080/5AGbfz/324331/14741
+#EXTINF:-1 tvg-name="US Bounce XL[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bounce XL[960x540].png",US Bounce XL[960x540]
+http://nocable.cc:8080/5AGbfz/324331/48323
+#EXTINF:-1 tvg-name="US Bravo (East)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bravo (East)[960x540].png",US Bravo (East)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20859
+#EXTINF:-1 tvg-name="US Cartoon Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Cartoon Network[960x540].png",US Cartoon Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46708
+#EXTINF:-1 tvg-name="USA: CMT HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: CMT HD[960x540].png",USA: CMT HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/10476
+#EXTINF:-1 tvg-name="US CNN[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US CNN[960x540].png",US CNN[960x540]
+http://nocable.cc:8080/5AGbfz/324331/1817
+#EXTINF:-1 tvg-name="US Comedy Central (East)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Comedy Central (East)[960x540].png",US Comedy Central (East)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/7466
+#EXTINF:-1 tvg-name="US Cooking Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Cooking Channel[960x540].png",US Cooking Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9229
+#EXTINF:-1 tvg-name="US Cozi[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Cozi[960x540].png",US Cozi[960x540]
+http://nocable.cc:8080/5AGbfz/324331/11868
+#EXTINF:-1 tvg-name="US Discovery Channel (East)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Discovery Channel (East)[960x540].png",US Discovery Channel (East)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46720
+#EXTINF:-1 tvg-name="US Discovery Channel East[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Discovery Channel East[960x540].png",US Discovery Channel East[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9811
+#EXTINF:-1 tvg-name="USA: DISCOVERY FAMILY[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: DISCOVERY FAMILY[960x540].png",USA: DISCOVERY FAMILY[960x540]
+http://nocable.cc:8080/5AGbfz/324331/10538
+#EXTINF:-1 tvg-name="US Bally Sports North (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports North (A)[960x540].png",US Bally Sports North (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20928
+#EXTINF:-1 tvg-name="US Bally Sports Carolinas (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports Carolinas (A)[960x540].png",US Bally Sports Carolinas (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20929
+#EXTINF:-1 tvg-name="US Bally Sports South[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Bally Sports South[960x540].png",US Bally Sports South[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20931
+#EXTINF:-1 tvg-name="US Fuse[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Fuse[960x540].png",US Fuse[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46701
+#EXTINF:-1 tvg-name="US Great American Country[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Great American Country[960x540].png",US Great American Country[960x540]
+http://nocable.cc:8080/5AGbfz/324331/17640
+#EXTINF:-1 tvg-name="US Grit TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Grit TV[960x540].png",US Grit TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20861
+#EXTINF:-1 tvg-name="US HBO[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US HBO[960x540].png",US HBO[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9264
+#EXTINF:-1 tvg-name="US HBO 2 (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US HBO 2 (A)[960x540].png",US HBO 2 (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9816
+#EXTINF:-1 tvg-name="US HDNET MOVIES[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US HDNET MOVIES[960x540].png",US HDNET MOVIES[960x540]
+http://nocable.cc:8080/5AGbfz/324331/16265
+#EXTINF:-1 tvg-name="US History Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US History Channel[960x540].png",US History Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/15017
+#EXTINF:-1 tvg-name="US HLN[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US HLN[960x540].png",US HLN[960x540]
+http://nocable.cc:8080/5AGbfz/324331/17748
+#EXTINF:-1 tvg-name="US Lifetime Movie[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Lifetime Movie[960x540].png",US Lifetime Movie[960x540]
+http://nocable.cc:8080/5AGbfz/324331/2208
+#EXTINF:-1 tvg-name="US Marquee Sports Network (HD) (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Marquee Sports Network (HD) (A)[960x540].png",US Marquee Sports Network (HD) (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/13379
+#EXTINF:-1 tvg-name="US MSNBC[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US MSNBC[960x540].png",US MSNBC[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9296
+#EXTINF:-1 tvg-name="US MTV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US MTV[960x540].png",US MTV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9818
+#EXTINF:-1 tvg-name="USA: NBA TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: NBA TV[960x540].png",USA: NBA TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20073
+#EXTINF:-1 tvg-name="US Golf Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Golf Channel[960x540].png",US Golf Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9806
+#EXTINF:-1 tvg-name="US Newsmax TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Newsmax TV[960x540].png",US Newsmax TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/18939
+#EXTINF:-1 tvg-name="US NHL Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NHL Network[960x540].png",US NHL Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20179
+#EXTINF:-1 tvg-name="US Nick Jr[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Nick Jr[960x540].png",US Nick Jr[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46710
+#EXTINF:-1 tvg-name="US Outdoor Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Outdoor Channel[960x540].png",US Outdoor Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9244
+#EXTINF:-1 tvg-name="US Cinemax Outermax (X)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Cinemax Outermax (X)[960x540].png",US Cinemax Outermax (X)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/21012
+#EXTINF:-1 tvg-name="US Paramount Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Paramount Network[960x540].png",US Paramount Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/16201
+#EXTINF:-1 tvg-name="US Paramount TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Paramount TV[960x540].png",US Paramount TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/10464
+#EXTINF:-1 tvg-name="US RFD-TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US RFD-TV[960x540].png",US RFD-TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/17868
+#EXTINF:-1 tvg-name="US Discovery Science[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Discovery Science[960x540].png",US Discovery Science[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20866
+#EXTINF:-1 tvg-name="US Showtime Extreme (East) (SP)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Showtime Extreme (East) (SP)[960x540].png",US Showtime Extreme (East) (SP)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/13220
+#EXTINF:-1 tvg-name="US Smithsonian Channel (East)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Smithsonian Channel (East)[960x540].png",US Smithsonian Channel (East)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/31150
+#EXTINF:-1 tvg-name="US Sportsnet New York (SNY) (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Sportsnet New York (SNY) (A)[960x540].png",US Sportsnet New York (SNY) (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20938
+#EXTINF:-1 tvg-name="US Sportsman Channel (A)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Sportsman Channel (A)[960x540].png",US Sportsman Channel (A)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/79913
+#EXTINF:-1 tvg-name="US TBS[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US TBS[960x540].png",US TBS[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20867
+#EXTINF:-1 tvg-name="US Golf Channel[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Golf Channel[960x540].png",US Golf Channel[960x540]
+http://nocable.cc:8080/5AGbfz/324331/46728
+#EXTINF:-1 tvg-name="CA Turner Classic Movies[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Turner Classic Movies[960x540].png",CA Turner Classic Movies[960x540]
+http://nocable.cc:8080/5AGbfz/324331/66242
+#EXTINF:-1 tvg-name="USA: TV Land Classic HD[960x540]" tvg-logo="https://live.fanmingming.cn/tv/USA: TV Land Classic HD[960x540].png",USA: TV Land Classic HD[960x540]
+http://nocable.cc:8080/5AGbfz/324331/9271
+#EXTINF:-1 tvg-name="US TV One[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US TV One[960x540].png",US TV One[960x540]
+http://nocable.cc:8080/5AGbfz/324331/20868
+#EXTINF:-1 tvg-name="US Root Sports Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Root Sports Network[960x540].png",US Root Sports Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/85232
+#EXTINF:-1 tvg-name="CA | BBC EARTH[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA | BBC EARTH[960x540].png",CA | BBC EARTH[960x540]
+http://nocable.cc:8080/5AGbfz/324331/99621
+#EXTINF:-1 tvg-name="CA Global Durham (CHEX-DT-2)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Durham (CHEX-DT-2)[960x540].png",CA Global Durham (CHEX-DT-2)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/100453
+#EXTINF:-1 tvg-name="CA WILD TV[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA WILD TV[960x540].png",CA WILD TV[960x540]
+http://nocable.cc:8080/5AGbfz/324331/100456
+#EXTINF:-1 tvg-name="CA Super Channel Heart & Home[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Super Channel Heart & Home[960x540].png",CA Super Channel Heart & Home[960x540]
+http://nocable.cc:8080/5AGbfz/324331/100460
+#EXTINF:-1 tvg-name="CA CTV WINNIPEG (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV WINNIPEG (E)[960x540].png",CA CTV WINNIPEG (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/100630
+#EXTINF:-1 tvg-name="CA CITY TV WINNIPEG (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CITY TV WINNIPEG (E)[960x540].png",CA CITY TV WINNIPEG (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/100631
+#EXTINF:-1 tvg-name="PH TFC (X)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/PH TFC (X)[960x540].png",PH TFC (X)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/101823
+#EXTINF:-1 tvg-name="US GAC Family[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US GAC Family[960x540].png",US GAC Family[960x540]
+http://nocable.cc:8080/5AGbfz/324331/104877
+#EXTINF:-1 tvg-name="US FanDuel Sports Sun[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US FanDuel Sports Sun[960x540].png",US FanDuel Sports Sun[960x540]
+http://nocable.cc:8080/5AGbfz/324331/104917
+#EXTINF:-1 tvg-name="CA Silver Screen (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Silver Screen (E)[960x540].png",CA Silver Screen (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/107190
+#EXTINF:-1 tvg-name="CA: Travel Escape[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA: Travel Escape[960x540].png",CA: Travel Escape[960x540]
+http://nocable.cc:8080/5AGbfz/324331/108136
+#EXTINF:-1 tvg-name="US AT&T SportsNet Pittsburgh[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US AT&T SportsNet Pittsburgh[960x540].png",US AT&T SportsNet Pittsburgh[960x540]
+http://nocable.cc:8080/5AGbfz/324331/108178
+#EXTINF:-1 tvg-name="CA Global Calgary[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Calgary[960x540].png",CA Global Calgary[960x540]
+http://nocable.cc:8080/5AGbfz/324331/115349
+#EXTINF:-1 tvg-name="CA CTV LIFE (E)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV LIFE (E)[960x540].png",CA CTV LIFE (E)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/116506
+#EXTINF:-1 tvg-name="CA (FR) CASA SD (P)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) CASA SD (P)[960x540].png",CA (FR) CASA SD (P)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/116948
+#EXTINF:-1 tvg-name="US Game Show Network[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Game Show Network[960x540].png",US Game Show Network[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120633
+#EXTINF:-1 tvg-name="US NBC 13 (WVTM) Birmingham[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC 13 (WVTM) Birmingham[960x540].png",US NBC 13 (WVTM) Birmingham[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120639
+#EXTINF:-1 tvg-name="US Telemundo (WSNS) Chicago[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US Telemundo (WSNS) Chicago[960x540].png",US Telemundo (WSNS) Chicago[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120691
+#EXTINF:-1 tvg-name="US NBC (WDIV) Detroit[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WDIV) Detroit[960x540].png",US NBC (WDIV) Detroit[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120717
+#EXTINF:-1 tvg-name="US NBC (WITN) Washington (F)[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WITN) Washington (F)[960x540].png",US NBC (WITN) Washington (F)[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120737
+#EXTINF:-1 tvg-name="US NBC (KSNV) Las Vegas[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (KSNV) Las Vegas[960x540].png",US NBC (KSNV) Las Vegas[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120743
+#EXTINF:-1 tvg-name="US CBS WLNY[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US CBS WLNY[960x540].png",US CBS WLNY[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120752
+#EXTINF:-1 tvg-name="US NBC (WSMV) Nashville[960x540]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WSMV) Nashville[960x540].png",US NBC (WSMV) Nashville[960x540]
+http://nocable.cc:8080/5AGbfz/324331/120799
+#EXTINF:-1 tvg-name="US NBC 2 (WESH) ORLANDO[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC 2 (WESH) ORLANDO[1280x720].png",US NBC 2 (WESH) ORLANDO[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121147
+#EXTINF:-1 tvg-name="US FOX 28 (WTGS) Savannah[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX 28 (WTGS) Savannah[1280x720].png",US FOX 28 (WTGS) Savannah[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121148
+#EXTINF:-1 tvg-name="US ABC (WPVI) Philadelphia[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC (WPVI) Philadelphia[1280x720].png",US ABC (WPVI) Philadelphia[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121149
+#EXTINF:-1 tvg-name="US CBS 19 ((WOIO)) Cleveland[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 19 ((WOIO)) Cleveland[1280x720].png",US CBS 19 ((WOIO)) Cleveland[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121152
+#EXTINF:-1 tvg-name="Florida - Alabama[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/Florida - Alabama[1280x720].png",Florida - Alabama[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121154
+#EXTINF:-1 tvg-name="US abc 12 (KSAT) San Antonio[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc 12 (KSAT) San Antonio[1280x720].png",US abc 12 (KSAT) San Antonio[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121156
+#EXTINF:-1 tvg-name="US NBC 4 (WOAI) San Antonio (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC 4 (WOAI) San Antonio (H)[1280x720].png",US NBC 4 (WOAI) San Antonio (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121157
+#EXTINF:-1 tvg-name="US ABC 26 (WGNO) New Orleans[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 26 (WGNO) New Orleans[1280x720].png",US ABC 26 (WGNO) New Orleans[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121159
+#EXTINF:-1 tvg-name="US CW 8 (KPAX) Missoula (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CW 8 (KPAX) Missoula (H)[1280x720].png",US CW 8 (KPAX) Missoula (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121163
+#EXTINF:-1 tvg-name="ABC: INDIANAPOLIS WRTV[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/ABC: INDIANAPOLIS WRTV[1280x720].png",ABC: INDIANAPOLIS WRTV[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121165
+#EXTINF:-1 tvg-name="US CW 19 (WPCW) Pittsburgh[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CW 19 (WPCW) Pittsburgh[1280x720].png",US CW 19 (WPCW) Pittsburgh[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121170
+#EXTINF:-1 tvg-name="US CBS (KFMB) San Diego (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (KFMB) San Diego (F)[1280x720].png",US CBS (KFMB) San Diego (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121175
+#EXTINF:-1 tvg-name="FOX: LAS VEGAS NV KVVU[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/FOX: LAS VEGAS NV KVVU[1280x720].png",FOX: LAS VEGAS NV KVVU[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121178
+#EXTINF:-1 tvg-name="US abc3 (KESQ) Palm Springs[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc3 (KESQ) Palm Springs[1280x720].png",US abc3 (KESQ) Palm Springs[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121235
+#EXTINF:-1 tvg-name="US CW 5 (KESQ-DT8) Palm Springs (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CW 5 (KESQ-DT8) Palm Springs (H)[1280x720].png",US CW 5 (KESQ-DT8) Palm Springs (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121236
+#EXTINF:-1 tvg-name="US NBC (KMIR) Palm Springs[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (KMIR) Palm Springs[1280x720].png",US NBC (KMIR) Palm Springs[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121237
+#EXTINF:-1 tvg-name="US CBS (KTXA) Fort Worth[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (KTXA) Fort Worth[1280x720].png",US CBS (KTXA) Fort Worth[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121238
+#EXTINF:-1 tvg-name="US MyTV (KDFI) Dallas[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US MyTV (KDFI) Dallas[1280x720].png",US MyTV (KDFI) Dallas[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121240
+#EXTINF:-1 tvg-name="US MY 33 (WBFS) Miami[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US MY 33 (WBFS) Miami[1280x720].png",US MY 33 (WBFS) Miami[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121246
+#EXTINF:-1 tvg-name="US NBC (WRGX) Dothan[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WRGX) Dothan[1280x720].png",US NBC (WRGX) Dothan[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121591
+#EXTINF:-1 tvg-name="FOX: DOTHAN AL WDFX[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/FOX: DOTHAN AL WDFX[1280x720].png",FOX: DOTHAN AL WDFX[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121592
+#EXTINF:-1 tvg-name="US abc18 (WDHN) Dothan[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc18 (WDHN) Dothan[1280x720].png",US abc18 (WDHN) Dothan[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121593
+#EXTINF:-1 tvg-name="US FOX (WFLX) West Palm Beach (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (WFLX) West Palm Beach (F)[1280x720].png",US FOX (WFLX) West Palm Beach (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121595
+#EXTINF:-1 tvg-name="US CBS 12 (WPEC) West Palm Beach[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 12 (WPEC) West Palm Beach[1280x720].png",US CBS 12 (WPEC) West Palm Beach[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121596
+#EXTINF:-1 tvg-name="US ABC 25 (WPBF) West Palm Beach[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 25 (WPBF) West Palm Beach[1280x720].png",US ABC 25 (WPBF) West Palm Beach[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121597
+#EXTINF:-1 tvg-name="US NBC 6 (WJAC) Johnstown[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC 6 (WJAC) Johnstown[1280x720].png",US NBC 6 (WJAC) Johnstown[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121664
+#EXTINF:-1 tvg-name="US ABC 5 (WCVB) Boston (A)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 5 (WCVB) Boston (A)[1280x720].png",US ABC 5 (WCVB) Boston (A)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121745
+#EXTINF:-1 tvg-name="US NBC (WBTS) Boston[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WBTS) Boston[1280x720].png",US NBC (WBTS) Boston[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121746
+#EXTINF:-1 tvg-name="CBS: FL FORT MYERS WINK[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CBS: FL FORT MYERS WINK[1280x720].png",CBS: FL FORT MYERS WINK[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/121761
+#EXTINF:-1 tvg-name="CA Dejaview HD (B)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Dejaview HD (B)[1280x720].png",CA Dejaview HD (B)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122001
+#EXTINF:-1 tvg-name="US FOX (WSYT) Syracuse (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (WSYT) Syracuse (F)[1280x720].png",US FOX (WSYT) Syracuse (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122003
+#EXTINF:-1 tvg-name="US CBS (WTVH) Syracuse (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WTVH) Syracuse (F)[1280x720].png",US CBS (WTVH) Syracuse (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122004
+#EXTINF:-1 tvg-name="US CBS 57 (WYMT-DT) Hazard[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 57 (WYMT-DT) Hazard[1280x720].png",US CBS 57 (WYMT-DT) Hazard[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122006
+#EXTINF:-1 tvg-name="US CBS (WKYT) Lexington[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WKYT) Lexington[1280x720].png",US CBS (WKYT) Lexington[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122007
+#EXTINF:-1 tvg-name="ABC: MANCHESTER WMUR[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/ABC: MANCHESTER WMUR[1280x720].png",ABC: MANCHESTER WMUR[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122057
+#EXTINF:-1 tvg-name="US ABC (WTVD) HD[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC (WTVD) HD[1280x720].png",US ABC (WTVD) HD[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122064
+#EXTINF:-1 tvg-name="FOX: AUGUSTA GA WFXG[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/FOX: AUGUSTA GA WFXG[1280x720].png",FOX: AUGUSTA GA WFXG[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122272
+#EXTINF:-1 tvg-name="US CBS (WRDW) Augusta (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WRDW) Augusta (F)[1280x720].png",US CBS (WRDW) Augusta (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122273
+#EXTINF:-1 tvg-name="US WGN 9 (WGNDT) Chicago[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US WGN 9 (WGNDT) Chicago[1280x720].png",US WGN 9 (WGNDT) Chicago[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122274
+#EXTINF:-1 tvg-name="US CBS 4 (WTVY) Dothan (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 4 (WTVY) Dothan (H)[1280x720].png",US CBS 4 (WTVY) Dothan (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122275
+#EXTINF:-1 tvg-name="US abc8 (WMTW) Portland[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc8 (WMTW) Portland[1280x720].png",US abc8 (WMTW) Portland[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/122276
+#EXTINF:-1 tvg-name="USA: Bet Gospel[1280x960]" tvg-logo="https://live.fanmingming.cn/tv/USA: Bet Gospel[1280x960].png",USA: Bet Gospel[1280x960]
+http://nocable.cc:8080/5AGbfz/324331/66080
+#EXTINF:-1 tvg-name="ABC: CHATTANOOGA WTVC[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/ABC: CHATTANOOGA WTVC[1280x720].png",ABC: CHATTANOOGA WTVC[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136741
+#EXTINF:-1 tvg-name="CA (FR) ICI RDI (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) ICI RDI (D)[1280x720].png",CA (FR) ICI RDI (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/164369
+#EXTINF:-1 tvg-name="CA CTV2 VANCOUVER ISLAND (E)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV2 VANCOUVER ISLAND (E)[1280x720].png",CA CTV2 VANCOUVER ISLAND (E)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136612
+#EXTINF:-1 tvg-name="CA Global Edmonton (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Edmonton (D)[1280x720].png",CA Global Edmonton (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/132271
+#EXTINF:-1 tvg-name="CA Global Monterial News (E)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Monterial News (E)[1280x720].png",CA Global Monterial News (E)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136641
+#EXTINF:-1 tvg-name="CA Global Peterborough News (E)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Global Peterborough News (E)[1280x720].png",CA Global Peterborough News (E)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137681
+#EXTINF:-1 tvg-name="CA One Soccer[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA One Soccer[1280x720].png",CA One Soccer[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135810
+#EXTINF:-1 tvg-name="FOX: CHATTANOOGA TN WTVC[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/FOX: CHATTANOOGA TN WTVC[1280x720].png",FOX: CHATTANOOGA TN WTVC[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136740
+#EXTINF:-1 tvg-name="UK: Channel 4[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/UK: Channel 4[1280x720].png",UK: Channel 4[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/99138
+#EXTINF:-1 tvg-name="CA CTV Sudbury Ontario HD (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV Sudbury Ontario HD (D)[1280x720].png",CA CTV Sudbury Ontario HD (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/100454
+#EXTINF:-1 tvg-name="CA CTV Timmins Ontario HD (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA CTV Timmins Ontario HD (D)[1280x720].png",CA CTV Timmins Ontario HD (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/100455
+#EXTINF:-1 tvg-name="CA: CBC Winnipeg[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA: CBC Winnipeg[1280x720].png",CA: CBC Winnipeg[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/100628
+#EXTINF:-1 tvg-name="CA Global News Winnipeg (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Global News Winnipeg (D)[1280x720].png",CA Global News Winnipeg (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/100629
+#EXTINF:-1 tvg-name="PH One News HD (C)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/PH One News HD (C)[1280x720].png",PH One News HD (C)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/101774
+#EXTINF:-1 tvg-name="CA COOKING Channel[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA COOKING Channel[1280x720].png",CA COOKING Channel[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/107960
+#EXTINF:-1 tvg-name="CA Global News Calgary (D)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA Global News Calgary (D)[1280x720].png",CA Global News Calgary (D)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/111067
+#EXTINF:-1 tvg-name="CA (FR) Canal Vie HD[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/CA (FR) Canal Vie HD[1280x720].png",CA (FR) Canal Vie HD[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/116947
+#EXTINF:-1 tvg-name="US: QVC[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US: QVC[1280x720].png",US: QVC[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/117707
+#EXTINF:-1 tvg-name="US ABC (WBAY) HD[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC (WBAY) HD[1280x720].png",US ABC (WBAY) HD[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135811
+#EXTINF:-1 tvg-name="US ABC (WLOS) HD (SP)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC (WLOS) HD (SP)[1280x720].png",US ABC (WLOS) HD (SP)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137047
+#EXTINF:-1 tvg-name="US ABC (WQAD) Moline[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC (WQAD) Moline[1280x720].png",US ABC (WQAD) Moline[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137242
+#EXTINF:-1 tvg-name="US ABC 12 (KBMT) Port Arthur (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 12 (KBMT) Port Arthur (H)[1280x720].png",US ABC 12 (KBMT) Port Arthur (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/158060
+#EXTINF:-1 tvg-name="US ABC 16 (WAPT) Jackson (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 16 (WAPT) Jackson (H)[1280x720].png",US ABC 16 (WAPT) Jackson (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135293
+#EXTINF:-1 tvg-name="US ABC 16 (WGXA-DT) Macon (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 16 (WGXA-DT) Macon (H)[1280x720].png",US ABC 16 (WGXA-DT) Macon (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/134941
+#EXTINF:-1 tvg-name="US ABC 6 (WDAY) Fargo (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 6 (WDAY) Fargo (H)[1280x720].png",US ABC 6 (WDAY) Fargo (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/160730
+#EXTINF:-1 tvg-name="US ABC 7 (WBBJ) Jackson (H)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US ABC 7 (WBBJ) Jackson (H)[1280x720].png",US ABC 7 (WBBJ) Jackson (H)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/147203
+#EXTINF:-1 tvg-name="US abc25 (WOLO) Columbia[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc25 (WOLO) Columbia[1280x720].png",US abc25 (WOLO) Columbia[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/125633
+#EXTINF:-1 tvg-name="US abc7 (WZVN) Fort Myers[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc7 (WZVN) Fort Myers[1280x720].png",US abc7 (WZVN) Fort Myers[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/149745
+#EXTINF:-1 tvg-name="US abc9 (KGUN) Tucson[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US abc9 (KGUN) Tucson[1280x720].png",US abc9 (KGUN) Tucson[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/125726
+#EXTINF:-1 tvg-name="US AT&T SportsNet Southwest (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US AT&T SportsNet Southwest (F)[1280x720].png",US AT&T SportsNet Southwest (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136909
+#EXTINF:-1 tvg-name="US CBS (KFVS) Cape Girardeau (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (KFVS) Cape Girardeau (F)[1280x720].png",US CBS (KFVS) Cape Girardeau (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136883
+#EXTINF:-1 tvg-name="US CBS (KGPE) Fresno (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (KGPE) Fresno (F)[1280x720].png",US CBS (KGPE) Fresno (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137682
+#EXTINF:-1 tvg-name="US CBS (WDEF) Chattanooga (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WDEF) Chattanooga (F)[1280x720].png",US CBS (WDEF) Chattanooga (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/136739
+#EXTINF:-1 tvg-name="US CBS (WGCL) Atlanta[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WGCL) Atlanta[1280x720].png",US CBS (WGCL) Atlanta[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/160715
+#EXTINF:-1 tvg-name="US CBS (WJTV) Jackson[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WJTV) Jackson[1280x720].png",US CBS (WJTV) Jackson[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135291
+#EXTINF:-1 tvg-name="US CBS (WSPA) HD[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS (WSPA) HD[1280x720].png",US CBS (WSPA) HD[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137048
+#EXTINF:-1 tvg-name="US CBS 30 (KXJB) Fargo[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 30 (KXJB) Fargo[1280x720].png",US CBS 30 (KXJB) Fargo[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/160731
+#EXTINF:-1 tvg-name="US CBS 7 (WNCN) Raleigh/Durham[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CBS 7 (WNCN) Raleigh/Durham[1280x720].png",US CBS 7 (WNCN) Raleigh/Durham[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/140820
+#EXTINF:-1 tvg-name="US CW (WYCW) HD (SP)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US CW (WYCW) HD (SP)[1280x720].png",US CW (WYCW) HD (SP)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137049
+#EXTINF:-1 tvg-name="US FanDuel Sports Great Lakes[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FanDuel Sports Great Lakes[1280x720].png",US FanDuel Sports Great Lakes[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/139272
+#EXTINF:-1 tvg-name="US FOX (KSAZ) Phoenix[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (KSAZ) Phoenix[1280x720].png",US FOX (KSAZ) Phoenix[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/137505
+#EXTINF:-1 tvg-name="US FOX (KVRR) Fargo (F)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (KVRR) Fargo (F)[1280x720].png",US FOX (KVRR) Fargo (F)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/160733
+#EXTINF:-1 tvg-name="US FOX (WDKY) Lexington[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (WDKY) Lexington[1280x720].png",US FOX (WDKY) Lexington[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/125675
+#EXTINF:-1 tvg-name="US FOX (WGXA) Macon[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (WGXA) Macon[1280x720].png",US FOX (WGXA) Macon[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/134940
+#EXTINF:-1 tvg-name="US FOX (WUHF) Rochester[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX (WUHF) Rochester[1280x720].png",US FOX (WUHF) Rochester[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135877
+#EXTINF:-1 tvg-name="US FOX 40 (WDBD) Jackson[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX 40 (WDBD) Jackson[1280x720].png",US FOX 40 (WDBD) Jackson[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135292
+#EXTINF:-1 tvg-name="US FOX 6 (WITI) Milwaukee[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US FOX 6 (WITI) Milwaukee[1280x720].png",US FOX 6 (WITI) Milwaukee[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/161142
+#EXTINF:-1 tvg-name="US Fox News[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US Fox News[1280x720].png",US Fox News[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135794
+#EXTINF:-1 tvg-name="US NBC (KVLY) Fargo[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (KVLY) Fargo[1280x720].png",US NBC (KVLY) Fargo[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/160732
+#EXTINF:-1 tvg-name="US NBC (WMGT) Macon[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WMGT) Macon[1280x720].png",US NBC (WMGT) Macon[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/134938
+#EXTINF:-1 tvg-name="US NBC (WSAZ) Huntington[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NBC (WSAZ) Huntington[1280x720].png",US NBC (WSAZ) Huntington[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/125915
+#EXTINF:-1 tvg-name="US NewsNation[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US NewsNation[1280x720].png",US NewsNation[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/161450
+#EXTINF:-1 tvg-name="US PBS (WGBH) MA | Boston[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US PBS (WGBH) MA | Boston[1280x720].png",US PBS (WGBH) MA | Boston[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/149621
+#EXTINF:-1 tvg-name="US PBS (WNED) HD (SP)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US PBS (WNED) HD (SP)[1280x720].png",US PBS (WNED) HD (SP)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/139756
+#EXTINF:-1 tvg-name="US Poker Go[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US Poker Go[1280x720].png",US Poker Go[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/140814
+#EXTINF:-1 tvg-name="US Telemundo 31 (WTMO) Orlando[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/US Telemundo 31 (WTMO) Orlando[1280x720].png",US Telemundo 31 (WTMO) Orlando[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/139149
+#EXTINF:-1 tvg-name="USA: NFL NETWORK (1)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/USA: NFL NETWORK (1)[1280x720].png",USA: NFL NETWORK (1)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/159091
+#EXTINF:-1 tvg-name="USA: NFL NETWORK (2)[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/USA: NFL NETWORK (2)[1280x720].png",USA: NFL NETWORK (2)[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/159117
+#EXTINF:-1 tvg-name="WI | Green Bay | FOX WLUK[1280x720]" tvg-logo="https://live.fanmingming.cn/tv/WI | Green Bay | FOX WLUK[1280x720].png",WI | Green Bay | FOX WLUK[1280x720]
+http://nocable.cc:8080/5AGbfz/324331/135812
